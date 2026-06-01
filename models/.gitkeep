@@ -1,0 +1,3 @@
+# Trained model files are saved here by src/train.py
+# xgb_model.pkl, feature_names.pkl, encoders.pkl
+# Plots: roc_curve.png, confusion_matrix.png, shap_summary.png, shap_bar.png
